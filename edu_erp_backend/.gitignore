@@ -1,0 +1,12 @@
+# Django
+*.log
+*.pot
+__pycache__/
+venv/
+.env
+
+# Database
+db.sqlite3
+
+# Docker
+.dockerignore
